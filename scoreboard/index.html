@@ -1,0 +1,58 @@
+<html>
+    <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Oi&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <div class="container">
+            
+            <div>
+                <h3>HOME</h3>
+                <div class="score-background" id="first-score">
+                    0
+                    </div>
+                <div class="buttonDiv">
+                    <button class="buttons" onclick="addOneA()"> +1</button>
+                    </div>
+                <div class="buttonDiv">
+                    <button class="buttons" onclick="addTwoA()"> +2 </button>
+                    </div>
+                <div class="buttonDiv">
+                    <button class="buttons" onclick="addThreeA()"> +3</button>
+                    </div>
+                    <button class="reset-button" onclick="resetButton1()">RESET SCORE</button>
+                    </div>
+            
+            
+            <div>
+                <h3>GUEST</h3>
+                <div class="score-background" id="second-score">
+                    0
+                    </div>
+                
+                <div class="buttonDiv">
+                    <button class="buttons" onclick="addOneB()"> +1 </button>
+                    </div>
+                <div class="buttonDiv">
+                    <button class="buttons" onclick="addTwoB()"> +2 </button>
+                    </div>
+                <div class="buttonDiv">
+                    <button class="buttons" onclick="addThreeB()"> +3 </button>
+                    </div>
+                    <button class="reset-button" onclick="resetButton2()">RESET SCORE</button>
+                    
+            </div>
+            
+        </div>
+        <div>
+            <h3>
+                <button class="reset-button" onclick="resetGame()">
+                    RESET GAME
+                </button>
+            </h3>
+            </div>
+        <script src="index.js"></script>
+    </body>
+</html>
